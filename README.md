@@ -1129,7 +1129,7 @@ that no reader mistakes their absence from the findings for evidence that they d
 | SSH authorized-keys backdoor, account creation, cron persistence | `T1098.004`, `T1136`, `T1053.003` | The attacker held a valid key and root-capable access on two hosts. Nothing here establishes whether it left a way back in. |
 | Container or host escape from the notebook workload | `T1611` | Notebook workloads are commonly containerised. Whether the interpreter attempted to break out of its boundary is unknown. |
 | Destructive impact or encryption | `T1486`, `T1485` | The operation is characterised as theft. No query confirms the database was left intact. |
-| Anti-forensic activity — history clearing, log truncation | `T1070.003`, `T1070.002` | Shell history is load-bearing evidence throughout this report. Whether it was tampered with was never checked. |
+| Anti-forensic activity — history clearing, log truncation | `T1070.003`, `T1685.006` | Shell history is load-bearing evidence throughout this report. Whether it was tampered with was never checked. |
 | Credential reuse after `11:57` | `T1078.004` | The `svc-notebook` key and the bastion deploy key are still valid. Activity outside the hunt window was not examined. |
 
 Closing these is the next hunt, not a claim this one makes. The queries below are the ones I
