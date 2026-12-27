@@ -313,7 +313,7 @@ LinuxNetwork_CL
 - **Why it matters:** ATT&CK `T1552.005` describes the metadata-service theft itself. ATLAS adds the part ATT&CK doesn't capture: an AI agent used its own tooling to do it.
 - **Lesson:** For AI-driven intrusions, map to both frameworks. Each describes a different layer of the same event.
 
-## Section 3 – Defense Evasion
+## Section 3 – Stealth
 
 ### Finding 3.1 – One key behind every malicious call
 
@@ -1207,7 +1207,7 @@ Each observed behavior mapped to MITRE ATT&CK, plus the ATLAS classification fro
 | Execution | Python payload in the kernel | `T1059.006` Command and Scripting Interpreter: Python |
 | Credential Access | EC2 metadata credential theft | `T1552.005` Unsecured Credentials: Cloud Instance Metadata API |
 | Credential Access | Agent used its own tool to harvest credentials | ATLAS `AML.T0098` AI Agent Tool Credential Harvesting (Realized) |
-| Defense Evasion | Use of the stolen `svc-notebook` key | `T1078.004` Valid Accounts: Cloud Accounts |
+| Stealth | Use of the stolen `svc-notebook` key | `T1078.004` Valid Accounts: Cloud Accounts |
 | Discovery | `ListSecrets` and `DescribeSecret` enumeration | `T1526` Cloud Service Discovery |
 | Command and Control | Rotating egress to avoid throttling | `T1090.003` Proxy: Multi-hop Proxy |
 | Credential Access | Secrets Manager key retrieval | `T1555.006` Credentials from Password Stores: Cloud Secrets Management Stores |
